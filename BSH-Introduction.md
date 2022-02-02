@@ -3,7 +3,7 @@
 - 中文名：十万哥
 - 英文名：Brother Shiwan
 - 官网：www.brothershiwan.com
-- discord：https://discord.gg/9daBD86K
+- discord：https://discord.gg/J3qJDWbEYb
 - 代币：BSH
 - 区块链：Chia
 - Asset ID：6e1815ee33e943676ee437a42b7d239c0d0826902480e4c3781fee4b327e1b6b
